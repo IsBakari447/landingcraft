@@ -1,0 +1,11 @@
+{
+  "theme": "dark",
+  "blocks": [
+    {
+      "type": "hero",
+      "title": "Crée ta page en quelques minutes",
+      "subtitle": "LandingCraft te permet de créer des pages modernes sans coder",
+      "button": "Commencer"
+    }
+  ]
+}

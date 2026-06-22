@@ -1,0 +1,11 @@
+{
+  "theme": "dark",
+  "blocks": [
+    {
+      "type": "section",
+      "blocks": [
+        { "type": "paragraph", "text": "© 2026 LandingCraft. Tous droits réservés." }
+      ]
+    }
+  ]
+}

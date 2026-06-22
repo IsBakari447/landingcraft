@@ -1,0 +1,23 @@
+{
+  "theme": "light",
+  "blocks": [
+    { "type": "headline", "text": "Choisis ton plan" },
+    { "type": "paragraph", "text": "Simple, transparent, sans engagement." },
+    {
+      "type": "section",
+      "blocks": [
+        { "type": "subheadline", "text": "Gratuit" },
+        { "type": "paragraph", "text": "Idéal pour commencer." },
+        { "type": "button", "text": "Commencer" }
+      ]
+    },
+    {
+      "type": "section",
+      "blocks": [
+        { "type": "subheadline", "text": "Pro" },
+        { "type": "paragraph", "text": "Pour les créateurs sérieux." },
+        { "type": "button", "text": "Passer au Pro" }
+      ]
+    }
+  ]
+}

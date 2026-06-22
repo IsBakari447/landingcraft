@@ -1,0 +1,20 @@
+{
+  "theme": "light",
+  "blocks": [
+    { "type": "headline", "text": "Fonctionnalités principales" },
+    {
+      "type": "section",
+      "blocks": [
+        { "type": "subheadline", "text": "Éditeur visuel" },
+        { "type": "paragraph", "text": "Glisser-déposer, blocs, images, sections." }
+      ]
+    },
+    {
+      "type": "section",
+      "blocks": [
+        { "type": "subheadline", "text": "Templates modernes" },
+        { "type": "paragraph", "text": "Hero, Pricing, Features, Footer." }
+      ]
+    }
+  ]
+}
