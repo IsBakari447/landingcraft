@@ -1,36 +1,113 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# LandingCraft
 
-## Getting Started
+LandingCraft is a SaaS-style landing page builder built with Next.js, React, TypeScript, Tailwind CSS and Supabase. It lets users create, edit, preview and publish landing pages from a modern dashboard.
 
-First, run the development server:
+## Features
+
+- Public marketing homepage
+- Authentication with Supabase
+- User dashboard
+- Landing page creation flow
+- Block-based editor
+- Template gallery
+- Public page rendering at `/p/[slug]`
+- Theme selection
+- Multilingual UI foundation
+- Stripe checkout/webhook API placeholders
+
+## Tech Stack
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Supabase
+- Stripe API routes
+- ESLint
+
+## Project Structure
+
+```text
+app/                  Next.js app routes
+app/dashboard/        Dashboard and page management
+app/p/[slug]/         Public landing page renderer
+app/login/            Login page
+app/register/         Register page
+components/           Reusable UI and editor components
+lib/                  Supabase and shared utilities
+public/               Static assets
+```
+
+## Requirements
+
+- Node.js 20 or later
+- npm
+- Supabase project
+
+## Local Setup
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Create a local environment file:
+
+```bash
+cp .env.local.example .env.local
+```
+
+If no example file exists, create `.env.local` manually and configure the required Supabase and Stripe variables used by the app.
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Useful Commands
 
-## Learn More
+```bash
+npm run dev
+npm run build
+npm run start
+npm run lint
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Deployment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The recommended deployment target is Vercel.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Typical configuration:
 
-## Deploy on Vercel
+```text
+Framework: Next.js
+Build command: npm run build
+Output: Next.js default
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Required production environment variables should be configured in the hosting dashboard, not committed to Git.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Security Notes
+
+- Keep Supabase keys and Stripe secrets out of the repository.
+- Use Row Level Security in Supabase tables.
+- Verify authentication before allowing dashboard access.
+- Validate webhook signatures before trusting Stripe events.
+
+## Author
+
+Developed by Issa Bakari.
+
+GitHub:
+
+```text
+https://github.com/IsBakari447
+```
